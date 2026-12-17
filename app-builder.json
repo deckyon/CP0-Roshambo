@@ -1,0 +1,26 @@
+{
+  "package_name": "roshambo",
+  "version": "1.0.0",
+  "app_name": "Roshambo",
+  "bin_name": "roshambo",
+  "description": "Best-of-five rock paper scissors against the computer",
+  "store": {
+    "summary": "Best-of-five rock paper scissors against the computer",
+    "description": "Play best-of-five Roshambo matches against the computer on your Cardputer Zero. Single-keypress throws, emoji hand icons, and persistent all-time stats including matches won and your best winning margin. No network or hardware permissions required.",
+    "categories": ["Games"],
+    "screenshots": ["screenshots/main.png"],
+    "icon": "packaging/icon.png",
+    "license": "MIT",
+    "author": { "display_name": "Brad Buskey" },
+    "share_code": "ROSH",
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": false,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    }
+  }
+}
