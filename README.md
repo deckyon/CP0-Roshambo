@@ -16,10 +16,3 @@ M5Stack Cardputer Zero.
 ```bash
 python3 roshambo.py
 ```
-
-## Publish
-
-```bash
-./czdev login
-./czdev publish --deb build/roshambo_1.0.0-1_all.deb
-
