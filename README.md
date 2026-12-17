@@ -17,19 +17,9 @@ M5Stack Cardputer Zero.
 python3 roshambo.py
 ```
 
-## Build the store package
-
-```bash
-# From a checkout of CardputerZero/AppBuilder:
-scripts/pack-deb.sh /path/to/roshambo-store --output-dir /path/to/roshambo-store/build
-```
-
 ## Publish
 
 ```bash
 ./czdev login
 ./czdev publish --deb build/roshambo_1.0.0-1_all.deb
-```
 
-Run `czdev publish` from this project directory so it finds
-`app-builder.json` and the store listing.
